@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stay a Little</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Stay a Little">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#1c2158">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/192.png">
+<link rel="apple-touch-icon" href="icons/180.png">
+<style>
+html, body { margin: 0; min-height: 100%; background: #1c2158; color: #fff3da; font: 600 19px/1.4 system-ui, sans-serif }
+body { min-height: 100dvh; box-sizing: border-box; display: grid; place-items: center; padding: max(16px, env(safe-area-inset-top)) max(24px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(24px, env(safe-area-inset-left)) }
+main { display: flex; flex-direction: column; align-items: center; gap: 14px; max-width: 30em; text-align: center }
+main > section { display: contents }
+[hidden] { display: none !important }
+p, ol, form { margin: 0 }
+ol { text-align: left; padding-left: 1.4em }
+form { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px }
+input { width: 15em; max-width: 80vw; box-sizing: border-box; padding: 10px 14px; border: 3px solid #241c40; border-radius: 16px; background: #fff; color: #241c40; font: inherit }
+button { min-height: 48px; padding: 4px 22px; border: 3px solid #241c40; border-radius: 16px; background: #f2b93a; color: #241c40; font: 800 19px/1 system-ui, sans-serif; box-shadow: 4px 4px 0 #0b0826; cursor: pointer }
+button.quiet { background: none; border: 0; box-shadow: none; color: #fff3da; text-decoration: underline; font-weight: 600; font-size: 17px }
+:focus-visible { outline: 4px solid #ffd04a; outline-offset: 3px }
+.bar { width: min(280px, 60vw); height: 14px; border: 3px solid #ffc765; border-radius: 10px; overflow: hidden }
+.bar i { display: block; height: 100%; background: #ffc765; transform-origin: 0 0; transform: scaleX(0) }
+</style>
+</head>
+<body>
+<main></main>
+<script type="module" src="gate.js"></script>
+</body>
+</html>
